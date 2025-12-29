@@ -1,0 +1,58 @@
+[
+    {
+        "Time": "2025-12-01 04:22:27",
+        "IP": "194.230.135.202",
+        "API Key": "9T0UQFugJssLzrAsA9LIwZhiVGDYxwvQ",
+        "Response Code": 200,
+        "API Response": "{\"success\":false,\"message\":\"You have insufficient credits to make this query. Please contact IPQualityScore support if this error persists.\",\"request_id\":\"caWw8RO5GA\"}"
+    },
+    {
+        "Time": "2025-12-01 04:22:27",
+        "IP": "194.230.135.202",
+        "API Key": "uUAb7Ieit0tPRxMVbzBu1hUHAB9yrEvr",
+        "Response Code": 200,
+        "API Response": "{\"success\":false,\"message\":\"You have insufficient credits to make this query. Please contact IPQualityScore support if this error persists.\",\"request_id\":\"caWw94H851\"}"
+    },
+    {
+        "Time": "2025-12-01 04:22:27",
+        "IP": "194.230.135.202",
+        "API Key": "PcPdK56Ry5hoo3pw82iqqXs4xlZD13Lo",
+        "Response Code": 200,
+        "API Response": "{\"success\":false,\"message\":\"You have insufficient credits to make this query. Please contact IPQualityScore support if this error persists.\",\"request_id\":\"caWw9lck9n\"}"
+    },
+    {
+        "Time": "2025-12-01 04:22:27",
+        "IP": "194.230.135.202",
+        "API Key": "zoIdZmzxVEnkgyjgydqaykMpzNiguV1n",
+        "Response Code": 200,
+        "API Response": "{\"success\":false,\"message\":\"You have insufficient credits to make this query. Please contact IPQualityScore support if this error persists.\",\"request_id\":\"caWwANez1B\"}"
+    },
+    {
+        "Time": "2025-12-01 04:22:27",
+        "IP": "194.230.135.202",
+        "API Key": "PBY5EghwzDsENABFCMEeeNRRB4Z9FBvF",
+        "Response Code": 200,
+        "API Response": "{\"success\":false,\"message\":\"You have insufficient credits to make this query. Please contact IPQualityScore support if this error persists.\",\"request_id\":\"caWwAzhEXa\"}"
+    },
+    {
+        "Time": "2025-12-01 04:22:28",
+        "IP": "194.230.135.202",
+        "API Key": "IcTVyNKIcWsYbZqu0MYfQtvw2BQ5VG6L",
+        "Response Code": 200,
+        "API Response": "{\"success\":false,\"message\":\"You have insufficient credits to make this query. Please contact IPQualityScore support if this error persists.\",\"request_id\":\"caWwBfQHNP\"}"
+    },
+    {
+        "Time": "2025-12-01 04:22:28",
+        "IP": "194.230.135.202",
+        "API Key": "dBsVDcyORhRfWAmrmrkznqhEIrJ0aQnP",
+        "Response Code": 200,
+        "API Response": "{\"success\":false,\"message\":\"You have insufficient credits to make this query. Please contact IPQualityScore support if this error persists.\",\"request_id\":\"caWwCUsv1d\"}"
+    },
+    {
+        "Time": "2025-12-01 04:22:28",
+        "IP": "194.230.135.202",
+        "API Key": "XPzxOPO5UX3tbjhTu725uWQXGwunXLBN",
+        "Response Code": 200,
+        "API Response": "{\"success\":false,\"message\":\"You have insufficient credits to make this query. Please contact IPQualityScore support if this error persists.\",\"request_id\":\"caWwDBBMcL\"}"
+    }
+]

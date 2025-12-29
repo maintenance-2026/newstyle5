@@ -1,0 +1,110 @@
+29-11 Inshallah Kheer
+Time: 2025-11-30 19:45:56 | IP: 188.63.235.139 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 139.235.63.188.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-11-30 19:48:43 | IP: 217.22.134.113 | Country: CH | City: Urnasch | Status: Bot | Fraud Score: 94 | Host: 113.134.22.217.bbcs.as8758.net | ISP: iWay AG
+Time: 2025-11-30 20:34:37 | IP: 178.196.100.224 | Country: CH | City: Pilgerhof | Status: Not Bot | Fraud Score: 0 | Host: 224.100.196.178.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-11-30 20:34:45 | IP: 213.55.242.21 | Country: CH | City: St. Gallen | Status: Not Bot | Fraud Score: 0 | Host: 213.55.242.21 | ISP: Salt Mobile
+Time: 2025-11-30 20:58:35 | IP: 178.192.137.152 | Country: CH | City: Birsfelden | Status: Not Bot | Fraud Score: 0 | Host: 152.137.192.178.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-11-30 21:08:22 | IP: 172.226.132.7 | Country: CH | City: Zurich | Status: Bot | Fraud Score: 84 | Host: a172-226-132-7.deploy.static.akamaitechnologies.com | ISP: iCloud Private Relay
+Time: 2025-11-30 21:09:54 | IP: 5.145.89.224 | Country: CH | City: Wynau | Status: Not Bot | Fraud Score: 0 | Host: 224-89-145-5.dyn.cable.qlnet.ch | ISP: Finecom Telecommunications AG
+Time: 2025-11-30 21:16:48 | IP: 51.154.116.62 | Country: CH | City: Renens | Status: Not Bot | Fraud Score: 0 | Host: 51.154.116.62 | ISP: Salt Mobile
+Time: 2025-11-30 21:22:26 | IP: 85.3.20.247 | Country: CH | City: Basel | Status: Not Bot | Fraud Score: 0 | Host: 247.20.3.85.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-11-30 22:12:32 | IP: 74.242.242.134 | Country: CH | City: Zurich | Status: Bot | Fraud Score: 100 | Host: 74.242.242.134 | ISP: Microsoft Corporation
+Time: 2025-11-30 22:24:41 | IP: 85.1.139.245 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 245.139.1.85.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-11-30 23:44:49 | IP: 104.28.98.106 | Country: CH | City: Lucerne | Status: Bot | Fraud Score: 84 | Host: 104.28.98.106 | ISP: iCloud Private Relay
+Time: 2025-12-01 01:09:07 | IP: 176.126.74.248 | Country: US | City: Dallas | Status: Bot | Fraud Score: 95 | Host: 176.126.74.248 | ISP: GTT Communications
+Time: 2025-12-01 05:11:26 | IP: 213.55.243.153 | Country: CH | City: Sissach | Status: Not Bot | Fraud Score: 0 | Host: 213.55.243.153 | ISP: Salt Mobile
+Time: 2025-12-01 05:50:16 | IP: 213.55.241.27 | Country: CH | City: St. Gallen | Status: Not Bot | Fraud Score: 20 | Host: 213.55.241.27 | ISP: Salt Mobile
+Time: 2025-12-01 05:52:40 | IP: 31.10.130.75 | Country: CH | City: Aarau | Status: Not Bot | Fraud Score: 0 | Host: 31-10-130-75.cgn.dynamic.upc.ch | ISP: Sunrise
+Time: 2025-12-01 05:57:43 | IP: 62.202.182.64 | Country: CH | City: Lostorf | Status: Not Bot | Fraud Score: 20 | Host: 64.182.202.62.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 06:06:17 | IP: 83.77.158.174 | Country: CH | City: Basel | Status: Not Bot | Fraud Score: 0 | Host: 174.158.77.83.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 07:06:58 | IP: 176.126.74.15 | Country: US | City: Dallas | Status: Bot | Fraud Score: 78 | Host: 176.126.74.15 | ISP: GTT Communications
+Time: 2025-12-01 07:29:21 | IP: 172.225.27.66 | Country: CH | City: Zurich | Status: Bot | Fraud Score: 84 | Host: a172-225-27-66.deploy.static.akamaitechnologies.com | ISP: iCloud Private Relay
+Time: 2025-12-01 07:33:29 | IP: 178.193.86.46 | Country: CH | City: Jongny | Status: Not Bot | Fraud Score: 0 | Host: 46.86.193.178.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 07:35:14 | IP: 185.213.59.138 | Country: CH | City: Bern | Status: Not Bot | Fraud Score: 0 | Host: 185.213.59.138 | ISP: Telecom Liechtenstein AG
+Time: 2025-12-01 07:39:41 | IP: 62.12.151.189 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 62.12.151.189 | ISP: Cyberlink AG
+Time: 2025-12-01 07:46:14 | IP: 197.211.185.123 | Country: CH | City: Zurich | Status: Bot | Fraud Score: 75 | Host: mobiledyn-197-211-185-123.mrsn.at | ISP: Mass Response Service
+Time: 2025-12-01 07:47:38 | IP: 185.213.59.138 | Country: CH | City: Bern | Status: Not Bot | Fraud Score: 0 | Host: 185.213.59.138 | ISP: Telecom Liechtenstein AG
+Time: 2025-12-01 07:58:26 | IP: 172.225.27.75 | Country: CH | City: Lausanne | Status: Bot | Fraud Score: 84 | Host: a172-225-27-75.deploy.static.akamaitechnologies.com | ISP: iCloud Private Relay
+Time: 2025-12-01 07:58:39 | IP: 172.225.27.75 | Country: CH | City: Lausanne | Status: Bot | Fraud Score: 84 | Host: a172-225-27-75.deploy.static.akamaitechnologies.com | ISP: iCloud Private Relay
+Time: 2025-12-01 08:07:41 | IP: 212.40.1.6 | Country: CH | City: Pully | Status: Bot | Fraud Score: 86 | Host: cache.google.com | ISP: VTX Services
+Time: 2025-12-01 08:18:43 | IP: 74.242.242.134 | Country: CH | City: Zurich | Status: Bot | Fraud Score: 100 | Host: 74.242.242.134 | ISP: Microsoft Corporation
+Time: 2025-12-01 08:24:25 | IP: 31.10.143.19 | Country: CH | City: Gossau | Status: Not Bot | Fraud Score: 0 | Host: 31-10-143-19.cgn.dynamic.upc.ch | ISP: Sunrise
+Time: 2025-12-01 09:01:03 | IP: 194.230.161.86 | Country: CH | City: Elgg | Status: Not Bot | Fraud Score: 0 | Host: mob-194-230-161-86.cgn.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 09:13:10 | IP: 194.230.160.171 | Country: CH | City: Oensingen | Status: Not Bot | Fraud Score: 20 | Host: mob-194-230-160-171.cgn.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 09:30:49 | IP: 213.55.242.206 | Country: CH | City: St. Gallen | Status: Not Bot | Fraud Score: 0 | Host: 213.55.242.206 | ISP: Salt Mobile
+Time: 2025-12-01 09:50:25 | IP: 156.203.161.212 | Country: EG | City: Giza | Status: Not Bot | Fraud Score: 20 | Host: 156.203.161.212 | ISP: Telecom Egypt
+Time: 2025-12-01 10:02:46 | IP: 178.197.207.21 | Country: CH | City: Langenthal | Status: Bot | Fraud Score: 100 | Host: 178.197.207.21 | ISP: Swisscom
+Time: 2025-12-01 10:07:48 | IP: 188.62.198.80 | Country: CH | City: Stans | Status: Not Bot | Fraud Score: 0 | Host: 80.198.62.188.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 10:10:02 | IP: 213.55.244.146 | Country: CH | City: Onex | Status: Not Bot | Fraud Score: 20 | Host: 213.55.244.146 | ISP: Salt Mobile
+Time: 2025-12-01 10:14:09 | IP: 172.226.108.42 | Country: DE | City: Nuremberg | Status: Bot | Fraud Score: 84 | Host: a172-226-108-42.deploy.static.akamaitechnologies.com | ISP: iCloud Private Relay
+Time: 2025-12-01 10:36:22 | IP: 85.7.149.250 | Country: CH | City: Basel | Status: Not Bot | Fraud Score: 0 | Host: 250.149.7.85.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 10:36:26 | IP: 188.62.198.80 | Country: CH | City: Stans | Status: Not Bot | Fraud Score: 0 | Host: 80.198.62.188.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 10:38:17 | IP: 188.62.198.80 | Country: CH | City: Stans | Status: Not Bot | Fraud Score: 0 | Host: 80.198.62.188.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 10:58:36 | IP: 178.198.206.26 | Country: CH | City: Praroman | Status: Not Bot | Fraud Score: 0 | Host: 26.206.198.178.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 11:01:36 | IP: 178.198.206.26 | Country: CH | City: Praroman | Status: Not Bot | Fraud Score: 0 | Host: 26.206.198.178.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 11:03:26 | IP: 178.198.206.26 | Country: CH | City: Praroman | Status: Not Bot | Fraud Score: 0 | Host: 26.206.198.178.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 11:05:27 | IP: 156.203.161.212 | Country: EG | City: Giza | Status: Not Bot | Fraud Score: 20 | Host: 156.203.161.212 | ISP: Telecom Egypt
+Time: 2025-12-01 11:05:54 | IP: 213.55.237.110 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 213.55.237.110 | ISP: Salt Mobile
+Time: 2025-12-01 11:11:02 | IP: 213.55.187.175 | Country: CH | City: Seedorf | Status: Not Bot | Fraud Score: 20 | Host: 213.55.187.175 | ISP: Salt Mobile
+Time: 2025-12-01 11:13:40 | IP: 178.194.19.220 | Country: CH | City: Seen | Status: Not Bot | Fraud Score: 0 | Host: 220.19.194.178.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 11:18:11 | IP: 194.230.144.162 | Country: CH | City: Lucerne | Status: Not Bot | Fraud Score: 20 | Host: mob-194-230-144-162.cgn.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 11:26:02 | IP: 62.167.162.168 | Country: CH | City: Altstatten | Status: Bot | Fraud Score: 82 | Host: xcpe-62-167-162-168.cgn.res.adslplus.ch | ISP: Sunrise
+Time: 2025-12-01 11:29:12 | IP: 178.197.207.21 | Country: CH | City: Langenthal | Status: Bot | Fraud Score: 100 | Host: 178.197.207.21 | ISP: Swisscom
+Time: 2025-12-01 11:56:40 | IP: 213.55.243.48 | Country: CH | City: St. Gallen | Status: Not Bot | Fraud Score: 0 | Host: 213.55.243.48 | ISP: Salt Mobile
+Time: 2025-12-01 12:03:03 | IP: 213.55.243.48 | Country: CH | City: St. Gallen | Status: Not Bot | Fraud Score: 0 | Host: 213.55.243.48 | ISP: Salt Mobile
+Time: 2025-12-01 12:24:13 | IP: 194.230.148.31 | Country: CH | City: Oetwil | Status: Not Bot | Fraud Score: 0 | Host: mob-194-230-148-31.cgn.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 12:50:48 | IP: 194.230.161.68 | Country: CH | City: Flawil | Status: Not Bot | Fraud Score: 20 | Host: mob-194-230-161-68.cgn.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 12:51:27 | IP: 194.230.148.189 | Country: CH | City: Rietgrabenhang | Status: Not Bot | Fraud Score: 20 | Host: mob-194-230-148-189.cgn.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 13:02:03 | IP: 77.58.25.227 | Country: CH | City: Thun | Status: Not Bot | Fraud Score: 0 | Host: 77-58-25-227.dclient.hispeed.ch | ISP: Sunrise
+Time: 2025-12-01 13:11:30 | IP: 213.55.237.103 | Country: CH | City: Jona | Status: Not Bot | Fraud Score: 20 | Host: 213.55.237.103 | ISP: Salt Mobile
+Time: 2025-12-01 13:52:33 | IP: 85.1.204.78 | Country: CH | City: Basel | Status: Not Bot | Fraud Score: 0 | Host: 78.204.1.85.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 13:59:14 | IP: 178.197.199.204 | Country: CH | City: Davos | Status: Bot | Fraud Score: 100 | Host: 178.197.199.204 | ISP: Swisscom
+Time: 2025-12-01 14:30:38 | IP: 62.202.183.206 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 206.183.202.62.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 14:32:30 | IP: 196.133.164.62 | Country: EG | City: Minya | Status: Not Bot | Fraud Score: 0 | Host: 196.133.164.62 | ISP: Vodafone Egypt
+Time: 2025-12-01 14:33:37 | IP: 62.202.183.206 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 206.183.202.62.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 14:34:55 | IP: 196.133.164.62 | Country: EG | City: Minya | Status: Not Bot | Fraud Score: 0 | Host: 196.133.164.62 | ISP: Vodafone Egypt
+Time: 2025-12-01 14:35:13 | IP: 196.133.164.62 | Country: EG | City: Minya | Status: Not Bot | Fraud Score: 0 | Host: 196.133.164.62 | ISP: Vodafone Egypt
+Time: 2025-12-01 14:39:09 | IP: 62.202.183.206 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 206.183.202.62.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 14:46:51 | IP: 194.230.144.178 | Country: CH | City: Wangen | Status: Not Bot | Fraud Score: 0 | Host: mob-194-230-144-178.cgn.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 14:53:44 | IP: 178.197.206.27 | Country: CH | City: Basel | Status: Not Bot | Fraud Score: 30 | Host: 178.197.206.27 | ISP: Swisscom
+Time: 2025-12-01 14:59:59 | IP: 178.199.101.23 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 23.101.199.178.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 15:03:24 | IP: 176.3.78.11 | Country: DE | City: Gotha | Status: Not Bot | Fraud Score: 0 | Host: dynamic-176-003-078-011.176.3.pool.telefonica.de | ISP: O2 Deutschland
+Time: 2025-12-01 15:18:13 | IP: 104.28.98.106 | Country: CH | City: Lucerne | Status: Bot | Fraud Score: 84 | Host: 104.28.98.106 | ISP: iCloud Private Relay
+Time: 2025-12-01 15:31:11 | IP: 178.82.107.212 | Country: CH | City: Wallisellen | Status: Not Bot | Fraud Score: 0 | Host: xcpe-178-82-107-212.dyn.res.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 15:32:46 | IP: 77.57.190.235 | Country: CH | City: Birmenstorf | Status: Not Bot | Fraud Score: 0 | Host: 77-57-190-235.dclient.hispeed.ch | ISP: Sunrise
+Time: 2025-12-01 15:37:28 | IP: 185.109.164.168 | Country: CH | City: Zollikofen | Status: Bot | Fraud Score: 94 | Host: 185.109.164.168 | ISP: iWay AG
+Time: 2025-12-01 15:42:09 | IP: 31.10.134.166 | Country: CH | City: Baden | Status: Not Bot | Fraud Score: 0 | Host: 31-10-134-166.cgn.dynamic.upc.ch | ISP: Sunrise
+Time: 2025-12-01 15:48:39 | IP: 194.230.148.195 | Country: CH | City: Jonschwil | Status: Not Bot | Fraud Score: 20 | Host: mob-194-230-148-195.cgn.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 15:51:56 | IP: 172.226.132.48 | Country: CH | City: Zurich | Status: Bot | Fraud Score: 84 | Host: a172-226-132-48.deploy.static.akamaitechnologies.com | ISP: iCloud Private Relay
+Time: 2025-12-01 16:10:11 | IP: 138.248.54.192 | Country: CH | City: Nidau | Status: Not Bot | Fraud Score: 0 | Host: 192-54-248-138-pool.dsl.qlnet.ch | ISP: Quickline AG
+Time: 2025-12-01 16:16:58 | IP: 62.2.248.58 | Country: CH | City: Zug | Status: Not Bot | Fraud Score: 0 | Host: 62-2-248-58.static.cablecom.ch | ISP: Sunrise
+Time: 2025-12-01 16:45:24 | IP: 178.39.42.33 | Country: CH | City: Wangen | Status: Not Bot | Fraud Score: 0 | Host: adsl-178-39-42-33.adslplus.ch | ISP: Sunrise
+Time: 2025-12-01 17:00:26 | IP: 31.10.152.112 | Country: CH | City: Kilchberg | Status: Not Bot | Fraud Score: 20 | Host: 31-10-152-112.cgn.dynamic.upc.ch | ISP: Sunrise
+Time: 2025-12-01 17:15:44 | IP: 91.52.33.63 | Country: DE | City: Isernhagen Farster Bauerschaft | Status: Not Bot | Fraud Score: 20 | Host: p5b34213f.dip0.t-ipconnect.de | ISP: Deutsche Telekom AG
+Time: 2025-12-01 17:18:06 | IP: 85.1.181.231 | Country: CH | City: Erlinsbach | Status: Not Bot | Fraud Score: 0 | Host: 231.181.1.85.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 17:25:44 | IP: 109.43.50.125 | Country: DE | City: Kempten | Status: Not Bot | Fraud Score: 20 | Host: ip-109-43-50-125.web.vodafone.de | ISP: Vodafone Germany
+Time: 2025-12-01 17:32:55 | IP: 83.77.158.174 | Country: CH | City: Basel | Status: Not Bot | Fraud Score: 0 | Host: 174.158.77.83.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 17:47:29 | IP: 85.4.76.227 | Country: CH | City: Rotkreuz | Status: Not Bot | Fraud Score: 0 | Host: 227.76.4.85.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 17:49:58 | IP: 178.192.106.151 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 151.106.192.178.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 18:01:28 | IP: 92.210.207.91 | Country: DE | City: Bunde | Status: Not Bot | Fraud Score: 20 | Host: ipservice-092-210-207-091.092.210.pools.vodafone-ip.de | ISP: Vodafone
+Time: 2025-12-01 18:06:24 | IP: 31.10.152.112 | Country: CH | City: Kilchberg | Status: Not Bot | Fraud Score: 20 | Host: 31-10-152-112.cgn.dynamic.upc.ch | ISP: Sunrise
+Time: 2025-12-01 18:28:09 | IP: 80.187.73.33 | Country: DE | City: Gelsenkirchen | Status: Not Bot | Fraud Score: 30 | Host: tmo-073-33.customers.d1-online.com | ISP: Deutsche Telekom AG
+Time: 2025-12-01 18:28:44 | IP: 80.187.73.33 | Country: DE | City: Gelsenkirchen | Status: Not Bot | Fraud Score: 30 | Host: tmo-073-33.customers.d1-online.com | ISP: Deutsche Telekom AG
+Time: 2025-12-01 18:36:47 | IP: 188.61.94.196 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 0 | Host: 196.94.61.188.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 18:43:18 | IP: 194.230.161.58 | Country: CH | City: Berg | Status: Not Bot | Fraud Score: 0 | Host: mob-194-230-161-58.cgn.sunrise.net | ISP: Sunrise
+Time: 2025-12-01 18:50:11 | IP: 5.144.2.84 | Country: CH | City: Grenchen | Status: Not Bot | Fraud Score: 0 | Host: 84-2-144-5.dyn.cable.qlnet.ch | ISP: Finecom Telecommunications AG
+Time: 2025-12-01 19:35:58 | IP: 213.55.237.34 | Country: CH | City: Zurich | Status: Not Bot | Fraud Score: 20 | Host: 213.55.237.34 | ISP: Salt Mobile
+Time: 2025-12-01 19:44:30 | IP: 31.31.48.133 | Country: CH | City: Sierre | Status: Bot | Fraud Score: 79 | Host: cache.google.com | ISP: netplus.ch SA
+Time: 2025-12-01 19:55:05 | IP: 85.7.100.164 | Country: CH | City: Fahrweid | Status: Not Bot | Fraud Score: 0 | Host: 164.100.7.85.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 20:06:43 | IP: 178.197.199.204 | Country: CH | City: Davos | Status: Bot | Fraud Score: 100 | Host: 178.197.199.204 | ISP: Swisscom
+Time: 2025-12-01 20:11:12 | IP: 178.197.199.204 | Country: CH | City: Davos | Status: Bot | Fraud Score: 100 | Host: 178.197.199.204 | ISP: Swisscom
+Time: 2025-12-01 20:18:47 | IP: 87.245.44.146 | Country: DE | City: Ostrhauderfehn | Status: Not Bot | Fraud Score: 0 | Host: dyndsl-087-245-044-146-teleos.ewe-ip-backbone.de | ISP: EWE TEL
+Time: 2025-12-01 20:27:02 | IP: 193.5.235.134 | Country: CH | City: Kaltbrunn | Status: Not Bot | Fraud Score: 20 | Host: bbcs-134.235.5.193.cust.wingo.ch | ISP: Swisscom
+Time: 2025-12-01 20:30:38 | IP: 85.7.149.250 | Country: CH | City: Basel | Status: Not Bot | Fraud Score: 0 | Host: 250.149.7.85.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 20:40:08 | IP: 178.197.202.171 | Country: CH | City: Basel | Status: Not Bot | Fraud Score: 20 | Host: 178.197.202.171 | ISP: Swisscom
+Time: 2025-12-01 20:55:42 | IP: 83.78.146.107 | Country: CH | City: Hohentannen | Status: Not Bot | Fraud Score: 0 | Host: 107.146.78.83.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 21:47:28 | IP: 85.1.31.78 | Country: CH | City: Greifensee | Status: Not Bot | Fraud Score: 0 | Host: 78.31.1.85.dynamic.cust.swisscom.net | ISP: Swisscom
+Time: 2025-12-01 22:26:53 | IP: 172.225.26.4 | Country: CH | City: Zurich | Status: Bot | Fraud Score: 84 | Host: a172-225-26-4.deploy.static.akamaitechnologies.com | ISP: iCloud Private Relay
+Time: 2025-12-02 10:42:28 | IP: 188.155.48.111 | Country: CH | City: Wurenlos | Status: Not Bot | Fraud Score: 0 | Host: xdsl-188-155-48-111.adslplus.ch | ISP: Sunrise
+Time: 2025-12-02 11:50:54 | IP: 176.10.111.246 | Country: CH | City: Bern | Status: Bot | Fraud Score: 78 | Host: 176.10.111.246 | ISP: Datasource AG
+Time: 2025-12-02 12:38:20 | IP: 46.128.129.62 | Country: DE | City: Frankfurt am Main | Status: Not Bot | Fraud Score: 0 | Host: 46.128.129.62.dyn.pyur.net | ISP: 16 originated by AS35244
